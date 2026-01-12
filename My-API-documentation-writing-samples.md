@@ -19,6 +19,8 @@ You can check yours account balance through bank's mobile app, net banking, UPI 
 `GET` operation is possible for this request.
 Endpoint for the operation is `{{baseUrl}}/v1/balance`.
 
+Responses return standard codes.
+
 Response code: 200 OK
 
 {
