@@ -15,3 +15,6 @@ Follow the below steps to authenticate required Stripe APIs.
 # Functionalities
 ## Balance check
 You can check yours account balance through bank's mobile app, net banking, UPI apps, etc. In every mode, the apt API's are triggered for effective usage.
+
+`GET` operation is possible for this request.
+Endpoint for the operation is `{{baseUrl}}/v1/balance`.
